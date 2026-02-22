@@ -1,0 +1,30 @@
+Department: Marketing
+---------------------------
+ID: 1, Name: Martin Wright, Fortnight Pay: 0.19
+ID: 2, Name: Jenny Canovan, Fortnight Pay: 0.15
+ID: 3, Name: Thomas Hedinger, Fortnight Pay: 0.12
+ID: 4, Name: Lara Masciowicz, Fortnight Pay: 0.27
+ID: 5, Name: Lawrence Dooley, Fortnight Pay: 0.23
+>> Department Total: 0.96
+
+Department: Sales
+---------------------------
+ID: 1, Name: Jeremy Pfeifer , Fortnight Pay: 0.27
+ID: 2, Name: Candace du Mars, Fortnight Pay: 0.19
+ID: 3, Name: Bamekan Sivabulasandaram, Fortnight Pay: 0.08
+ID: 4, Name: John Provis, Fortnight Pay: 0.23
+ID: 5, Name: Davina Coulston, Fortnight Pay: 0.15
+>> Department Total: 0.92
+
+Department: Accounting
+---------------------------
+ID: 1, Name: Fatima Alaiwi, Fortnight Pay: 0.27
+ID: 2, Name: Narelle Wilkins, Fortnight Pay: 0.31
+>> Department Total: 0.58
+
+Department: Finanace
+---------------------------
+>> Department Total: 0.00
+
+========================================
+Company Total Payroll: 2.46
