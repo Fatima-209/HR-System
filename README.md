@@ -60,20 +60,6 @@ HR-System/
 2. Choose the `HR-System` folder.
 3. Click **Run Project** (or press `F6`).
 
-### Running with Ant (command line)
-
-```bash
-ant build
-ant run
-```
-
-### Running the JAR directly
-
-```bash
-ant jar
-java -jar dist/HR-System.jar
-```
-
 ## Usage
 
 1. Launch the application — the **Human Resources System** main menu appears.
@@ -85,14 +71,6 @@ java -jar dist/HR-System.jar
 ## Data Format
 
 Department and employee records are stored in `startup.txt` using a simple line-based format: number of departments, followed by each department's name, location, employee count, and per-employee details (first name, last name, gender, address, salary scale).
-
-## Authors
-
-Group project developed by:
-- 202301089
-- 202302052
-- 202304063
-- 202302702
 
 ## Course
 
